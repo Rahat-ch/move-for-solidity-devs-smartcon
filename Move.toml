@@ -1,0 +1,16 @@
+[package]
+name = "stablecoin"
+version = "1.0.0"
+authors = []
+
+[addresses]
+stablecoin = "0x0efff0e33f119bef0039ca847692c48fb526d76931e8faa1b809ec48a7680744"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/movementlabsxyz/aptos-core.git"
+rev = "movement"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dev-dependencies]
